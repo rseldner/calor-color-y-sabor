@@ -10,7 +10,7 @@ ingredients: |
   1 cucharadita de azúcar
   1/2 taza de mantequilla
   2 latas de crema de elote
-  2 tazas de arina de maíz
+  2 tazas de harina de maíz
   2 tazas de leche de clavel (leche evaporada)
   4–5 tazas de queso rallado
   1 cucharada de polvo para hornear (baking powder)
@@ -20,7 +20,7 @@ permalink: "recipes/{{ title | slug }}/"
 
 1. Acrema la mantequilla en la batidora.
 2. Agrega la crema de elote y bate otro rato.
-3. Agrega la arina de maíz poco a poco.
+3. Agrega la harina de maíz poco a poco.
 4. Agrega el polvo para hornear.
 5. Agrega el queso rallado.
 6. Agrega la leche de clavel.
