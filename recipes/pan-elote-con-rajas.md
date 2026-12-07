@@ -1,4 +1,3 @@
-
 ---
 layout: recipe.njk
 title: Pan de Elote con Rajas
