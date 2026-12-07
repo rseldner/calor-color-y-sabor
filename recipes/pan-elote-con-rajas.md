@@ -10,7 +10,7 @@ ingredients: |
   1 cucharadita de azúcar
   1/2 taza de mantequilla
   2 latas de crema de elote
-  2 tazas de cornmeal amarillo
+  2 tazas de arina de maíz
   2 tazas de leche de clavel (leche evaporada)
   4–5 tazas de queso rallado
   1 cucharada de polvo para hornear (baking powder)
@@ -20,11 +20,11 @@ permalink: "recipes/{{ title | slug }}/"
 
 1. Acrema la mantequilla en la batidora.
 2. Agrega la crema de elote y bate otro rato.
-3. Agrega el polvo para hornear.
-4. Agrega el queso rallado.
-5. Agrega la leche de clavel.
-6. Agrega el azúcar.
-7. Agrega el cornmeal amarillo.
+3. Agrega la arina de maíz poco a poco.
+4. Agrega el polvo para hornear.
+5. Agrega el queso rallado.
+6. Agrega la leche de clavel.
+7. Agrega el azúcar.
 8. Rocía un Pyrex con aceite.
 9. Vierte la mitad de la mezcla en el Pyrex.
 10. Acomoda las rajas de chile verde sobre la mezcla.
