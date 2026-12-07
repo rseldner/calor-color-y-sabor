@@ -3,7 +3,7 @@ layout: recipe.njk
 title: Pan de Elote con Rajas
 category: baking
 time: 90 min
-serves: ""
+serves: "12+"
 blurb: Pan de elote salado con queso rallado, elote cremoso y rajas de chile verde, horneado hasta quedar doradito.
 tags: [mexicano, horneado, salado, elote, queso]
 ingredients: |
